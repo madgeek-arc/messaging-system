@@ -18,8 +18,7 @@
 ./mvnw com.mycila:license-maven-plugin:5.0.0:format        # add/refresh Apache headers
 ```
 
-Verified: `./mvnw verify` passes on `fix/report-issues` (37 tests). The MongoDB tests use
-Testcontainers and need Docker.
+The MongoDB tests use Testcontainers and need Docker.
 
 ## Local tips
 
